@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ChromaDB persistent store
+chroma_db/
+
+# PDFs (large binary files — upload separately)
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
